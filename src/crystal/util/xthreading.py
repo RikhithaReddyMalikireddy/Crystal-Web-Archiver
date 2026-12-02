@@ -515,7 +515,7 @@ def fg_wait_for(condition_func: Callable[[], bool], *, timeout: float | None, po
     from crystal.util.wx_fake import HeadlessModeError
     import wx
     
-    start_time = time.monotonic()  # capture
+    start_time = time.monotonic()  # Capture
     try:
         app = wx.GetApp()
     except HeadlessModeError:
